@@ -1,0 +1,21 @@
+html,body{
+    height: 100%;
+    width: 100%;
+    padding: 0;
+    box-sizing: border-box;
+}
+.box{
+    height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+#box1
+{
+   background-color: yellow;
+   padding: 40px;
+   display: flex;
+   flex-direction: column;
+justify-content: center;
+align-items: center;
+}
